@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | AURA Audio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">AURA</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">AURA</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">☀</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <main class="page-content products-page">
+        <section class="products-hero">
+            <h1 class="products-title">The <span class="gold">Collection</span></h1>
+            <p class="products-subtitle">Choose your perfect sound companion</p>
+        </section>
+
+        <section class="products-showcase">
+            <!-- Product 1 -->
+            <div class="product-card featured" data-product="pro">
+                <div class="product-3d" id="product1-3d"></div>
+                <div class="product-info">
+                    <div class="product-badge">Flagship</div>
+                    <h2 class="product-name">AURA Pro</h2>
+                    <p class="product-desc">Professional-grade headphones with industry-leading noise cancellation and
+                        studio-quality sound.</p>
+                    <ul class="product-features">
+                        <li>Active Noise Cancellation Pro</li>
+                        <li>50-hour battery life</li>
+                        <li>Hi-Res Audio certified</li>
+                        <li>Premium leather cushions</li>
+                    </ul>
+                    <div class="product-price">$399</div>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-product="studio">
+                <div class="product-3d" id="product2-3d"></div>
+                <div class="product-info">
+                    <div class="product-badge">Studio</div>
+                    <h2 class="product-name">AURA Studio</h2>
+                    <p class="product-desc">Designed for creators and audiophiles who demand flat frequency response and
+                        maximum comfort.</p>
+                    <ul class="product-features">
+                        <li>Reference-class drivers</li>
+                        <li>Open-back design</li>
+                        <li>Velour ear pads</li>
+                        <li>Detachable cable</li>
+                    </ul>
+                    <div class="product-price">$299</div>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-product="sport">
+                <div class="product-3d" id="product3-3d"></div>
+                <div class="product-info">
+                    <div class="product-badge">Active</div>
+                    <h2 class="product-name">AURA Sport</h2>
+                    <p class="product-desc">Sweat-resistant, secure fit, and powerful bass to fuel your workouts.</p>
+                    <ul class="product-features">
+                        <li>IPX7 waterproof</li>
+                        <li>Ear hook design</li>
+                        <li>30-hour battery</li>
+                        <li>Ambient mode</li>
+                    </ul>
+                    <div class="product-price">$199</div>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section class="comparison-section">
+            <h2 class="section-title">Compare <span class="gold">Models</span></h2>
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>AURA Pro</th>
+                            <th>AURA Studio</th>
+                            <th>AURA Sport</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Driver Size</td>
+                            <td>40mm</td>
+                            <td>50mm</td>
+                            <td>35mm</td>
+                        </tr>
+                        <tr>
+                            <td>Frequency Response</td>
+                            <td>4Hz - 40kHz</td>
+                            <td>5Hz - 50kHz</td>
+                            <td>20Hz - 20kHz</td>
+                        </tr>
+                        <tr>
+                            <td>Battery Life</td>
+                            <td>50 hours</td>
+                            <td>Wired only</td>
+                            <td>30 hours</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>250g</td>
+                            <td>300g</td>
+                            <td>180g</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">AURA</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Audio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initLoader();
+            initThemeToggle();
+            initMobileMenu();
+            initProducts3D();
+            initScrollAnimations();
+        });
+    </script>
+</body>
+
+</html>

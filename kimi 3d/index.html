@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Premium Sound Experience</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP for smooth animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">AURA</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <div class="loader-text">Loading Experience...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">AURA</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="theme-icon">☀</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page-content">
+        <!-- Hero Section with 3D -->
+        <section class="hero">
+            <div id="canvas-container" class="canvas-container"></div>
+
+            <div class="hero-content">
+                <div class="hero-badge">New Release</div>
+                <h1 class="hero-title">
+                    <span class="title-line">Experience</span>
+                    <span class="title-line gold">Pure Sound</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Immerse yourself in audiophile-grade precision with our flagship
+                    3D audio technology. Where engineering meets artistry.
+                </p>
+                <div class="hero-cta">
+                    <a href="products.html" class="btn btn-primary">
+                        <span>Explore Collection</span>
+                        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#features" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Hours Battery</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">40mm</span>
+                    <span class="stat-label">Drivers</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">ANC</span>
+                    <span class="stat-label">Active Noise Cancel</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="section-header">
+                <h2 class="section-title">Engineered for <span class="gold">Excellence</span></h2>
+                <p class="section-subtitle">Every detail crafted with precision</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor">
+                            <circle cx="32" cy="32" r="28" />
+                            <path d="M32 16v16l12 8" />
+                        </svg>
+                    </div>
+                    <h3>Hi-Res Audio</h3>
+                    <p>Studio-quality sound with 24-bit/96kHz support for the most demanding audiophiles.</p>
+                </div>
+
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor">
+                            <path d="M8 32c0-13.255 10.745-24 24-24s24 10.745 24 24-10.745 24-24 24" />
+                            <circle cx="32" cy="32" r="8" />
+                        </svg>
+                    </div>
+                    <h3>Spatial Audio</h3>
+                    <p>3D audio technology that places you in the center of your music, movies, and games.</p>
+                </div>
+
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor">
+                            <rect x="12" y="8" width="40" height="48" rx="4" />
+                            <path d="M20 20h24M20 32h24M20 44h16" />
+                        </svg>
+                    </div>
+                    <h3>Smart Control</h3>
+                    <p>Intuitive touch controls and voice assistant integration for seamless operation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Ready to Elevate Your Audio?</h2>
+                <p>Join thousands of audiophiles who've made the switch to AURA.</p>
+                <a href="products.html" class="btn btn-glow">Shop Now</a>
+            </div>
+            <div class="cta-particles" id="ctaParticles"></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">AURA</span>
+                <p>Premium audio for the discerning listener.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">AURA Pro</a></li>
+                        <li><a href="#">AURA Studio</a></li>
+                        <li><a href="#">AURA Sport</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">IG</a>
+                        <a href="#" class="social-link">TW</a>
+                        <a href="#" class="social-link">YT</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Audio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize home page specific features
+        document.addEventListener('DOMContentLoaded', () => {
+            initLoader();
+            initThemeToggle();
+            initMobileMenu();
+            initHero3D();
+            initScrollAnimations();
+            initTiltEffect();
+        });
+    </script>
+</body>
+
+</html>
